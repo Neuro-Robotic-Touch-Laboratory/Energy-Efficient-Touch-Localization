@@ -13,3 +13,4 @@ In combination with this code, a Python 3 module has been implemented in order t
 
 To reproduce the experimental results from the paper, please refer to the src/build/run_indentation_example.ipynb Notebook. **Note:** Running this notebook requires compiling the C++ library for SNN simulation and training. For compilation instructions, see the [setup](https://energy-efficient-touch-localization-doc.readthedocs.io/en/latest/setup.html) section in the documentation.
 
+Useful Data to reproduce the figures of the paper are reported in src/data_figs.
