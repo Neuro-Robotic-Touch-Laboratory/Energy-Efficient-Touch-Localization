@@ -1,6 +1,13 @@
 # Energy-Efficient-Touch-Localization
 
 This repository contains the code used to conduct the experiments detailed in the paper: "Bioinspired Spiking Architecture Enables Energy-Constrained Touch Encoding".
+The work introduces a neuromorphic tactile system that integrates artificial skin with spiking hardware to achieve high-accuracy touch encoding at ultra-low power. 
+By leveraging bioinspired circuit principles, the proposed architecture supports robust sensing under multitouch and dynamic interaction conditions while significantly reducing energy consumption.
+
+
+<p align="center"> <img src="imgs/FIG1.png" alt="Representation of the e-skin and of the neuromorphic processing of tactile stimuli." width="900"/> </p>
+
+
 
 ### Overview
 This repo includes code for:
