@@ -22,7 +22,7 @@ To reproduce the experimental results from the paper, please refer to the src/bu
 
 Useful Data to reproduce the figures of the paper are reported in src/data_figs.
 
-## Key Results
+### Key Results
 
 Our bioinspired spiking neural networks achieve super-resolution touch
 localization on an optical-fiber electronic skin, combining high spatial
