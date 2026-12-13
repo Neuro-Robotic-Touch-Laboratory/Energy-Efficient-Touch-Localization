@@ -22,6 +22,28 @@ To reproduce the experimental results from the paper, please refer to the src/bu
 
 Useful Data to reproduce the figures of the paper are reported in src/data_figs.
 
+## Key Results
+
+Our bioinspired spiking neural networks achieve super-resolution touch
+localization on an optical-fiber electronic skin, combining high spatial
+accuracy with ultra-low-power neuromorphic inference.
+
+| Metric | Result |
+|:---|:---|
+| Median localization error | **3.05 ± 0.13 mm** (SF-DIR) |
+| Error reduction | **32%** vs. deep learning baseline (4.49 ± 0.15 mm) |
+| Spatial super-resolution | Up to **10×** |
+| Inference power | **185 µW** |
+| Resting power | **8.7 µW** |
+| Hardware deployment | DYNAP-SE mixed-signal neuromorphic processor |
+| Generalization | Unseen multi-touch and dynamic stimuli |
+
+Power measurements refer to the neuromorphic processor.
+The networks generalize to complex tactile stimuli despite being
+trained on single-point indentations.
+
+See the [paper](https://www.nature.com/articles/s41467-026-68858-7)
+for detailed experimental results and hardware characterization.
 
 ### Cite
 If you find the code in this repository useful, please cite:
@@ -34,4 +56,3 @@ If you find the code in this repository useful, please cite:
   year={2026},
   publisher={Nature Publishing Group UK London}
 }
-
